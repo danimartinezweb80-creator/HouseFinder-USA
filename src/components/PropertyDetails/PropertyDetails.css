@@ -1,0 +1,20 @@
+.property-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.property-buttons button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.property-buttons button:hover {
+  background: darkgreen;
+}

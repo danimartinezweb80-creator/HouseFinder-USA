@@ -1,12 +1,10 @@
 import "./PropertyCard.css";
+import { Link } from "react-router-dom";
 
 function PropertyCard(props) {
   return (
     <div className="property-card">
-      <img
-        src="https://via.placeholder.com/300x200"
-        alt="Rental Home"
-      />
+      <img src={props.image} alt="Rental Home" />
 
       <h3>{props.city}, {props.state}</h3>
 
@@ -18,7 +16,9 @@ function PropertyCard(props) {
 
       <p className="verified">✅ Verified Listing</p>
 
-      <button>View Details</button>
+      <Link to={`/property/${props.id}`}>
+        <button>View Details</button>
+      </Link>
     </div>
   );
 }

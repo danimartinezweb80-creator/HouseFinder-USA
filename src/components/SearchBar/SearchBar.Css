@@ -12,11 +12,14 @@
 .search-box {
   display: flex;
   justify-content: center;
-  gap: 10px;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
-.search-box input {
-  width: 400px;
+.search-box input,
+.search-box select {
+  width: 250px;
   padding: 15px;
   border: 1px solid #ccc;
   border-radius: 8px;
@@ -30,6 +33,7 @@
   padding: 15px 25px;
   border-radius: 8px;
   cursor: pointer;
+  font-size: 16px;
 }
 
 .search-box button:hover {
